@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kabbo Chandra Dev, motion designer and video editor</title>
+  <meta name="description" content="Motion designer, video editor and graphic designer in Dhaka. SaaS UI animation, talking-head edits and commercial design.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 3l13 13-13 13L3 16z' fill='%23ffb457'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#top">Kabbo Chandra Dev</a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <h1 id="headline"><span>Visual flow</span> <span>controls the</span> <span>narrative</span></h1>
+      <p class="lede">I'm Kabbo, a motion designer and video editor in Dhaka. I animate software interfaces, cut talking-head videos and design ads.</p>
+
+      <div class="timeline">
+        <div class="ruler" aria-hidden="true"></div>
+        <div class="tracks" aria-hidden="true">
+          <div class="track"><b>Titles</b><i style="--s:4%;--w:46%"></i><i style="--s:58%;--w:30%"></i></div>
+          <div class="track"><b>UI motion</b><i style="--s:22%;--w:52%"></i></div>
+          <div class="track"><b>Footage</b><i style="--s:0%;--w:36%"></i><i style="--s:37%;--w:63%"></i></div>
+          <div class="playhead" id="playhead"></div>
+        </div>
+        <label class="sr" for="scrub">Scrub the timeline to stretch the headline</label>
+        <input id="scrub" type="range" min="0" max="1000" value="380">
+      </div>
+    </section>
+
+    <section id="work">
+      <h2>Selected work</h2>
+      <div class="work" id="workList"></div>
+    </section>
+
+    <section id="experience">
+      <h2>Where I've worked</h2>
+      <ul class="jobs" id="jobs"></ul>
+    </section>
+
+    <section id="about" class="about">
+      <h2>About</h2>
+      <div class="about-text">
+        <p>I studied graphic design at the Graphic Arts Institute and plan to take a BSc alongside work. I live in Mohammadpur, Dhaka.</p>
+        <p>I like dark interfaces, motion in the spirit of Apple and Iman Gadzhi, condensed and extended sans-serifs, and photographs that still look like photographs after retouching.</p>
+        <p>I also shoot: manual exposure, framing and colour grading on a small lighting kit. Away from the screen I co-manage a 5-katha loti kochu (taro stolon) farm in Bochaganj, Dinajpur.</p>
+      </div>
+      <dl class="tools" id="tools"></dl>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Have footage or an interface that needs to move?</h2>
+      <div class="links" id="links"></div>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Kabbo Chandra Dev</footer>
+
+  <dialog id="player">
+    <button type="button" id="close">Close</button>
+    <div id="frame"></div>
+  </dialog>
+
+  <script src="content.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
